@@ -1,1 +1,1 @@
-Uma das várias rodadas que compõe o [[Jogo]], iniciando com a [[mesa]] [[vazia]] e as [[pedra]]s sendo [[embaralhadas|Embaralhar]] e [[distribuídas|Distribuir]] e (se a [[partida]] não [[voltar]]) se estende até que um [[jogador]] [[bata|Batida]] (ou a partida [[trave|Travar]]).
+Uma das várias rodadas que compõe o [[Jogo]], iniciando com a [[mesa]] [[vazia]] e as [[pedra]]s sendo [[embaralhadas|Embaralhar]] e [[distribuídas|Distribuir]] e (se a partida não [[voltar]]) se estende até que um [[jogador]] [[bata|Batida]] (ou a partida [[trave|Travar]]).
