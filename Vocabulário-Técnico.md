@@ -2,7 +2,7 @@
 * [[Buxudinha]]: Quando uma [[Dupla]] ganha um Jogo sem que a outra [[Dupla]] faça nenhum [[Ponto]].
 * [[Cadeira]]: Diz-se que os [[Jogador]]es se sentam nas suas [[cadeira]]s pra [[jogar]]. As [[cadeira]]s são enumeradas de 0 a 3. Os [[jogador]]es se sentam alternando as [[Dupla]]s, com a [[Dupla]] 0 ocupando as [[cadeira]]s 0 e 2 enquanto a [[Dupla]] 1 ocupa as [[cadeira]]s 1 e 3.
 * [[Carroça]]: Uma [[Pedra]] que tem os dois [[Número]]s iguais. Cada uma é chamada por "[[Carroça]] de X" onde X é o [[Número]] repetido. A [[Carroça]] de [[Sena]] também é chamada de [[Dozão]].
-* [[Contagem de [[Ponto]]s]]: Método pra decidir a [[Dupla]] vitoriosa numa [[Partida]] que Travou: Vence a [[Dupla]] do [[Jogador]] que tiver menos [[Ponto]]s na [[Mão]] (podendo haver [[Empate]]).
+* [[Contagem de pontos]]: Método pra decidir a [[Dupla]] vitoriosa numa [[Partida]] que Travou: Vence a [[Dupla]] do [[Jogador]] que tiver menos [[Ponto]]s na [[Mão]] (podendo haver [[Empate]]).
 * [[Cruzada]]: Uma [[Batida]] com uma [[Carroça]] que poderia se encaixada em qualquer [[Lado]] da [[Mesa]].
 * [[Distribuir]]: Entregar secreta-e-aleatoriamente 6 [[Pedra]]s a cada [[Jogador]] (no início de cada [[Partida]]).
 * [[Dobrada]]: Uma [[Partida]] é [[Dobrada]] se a anterior terminou em [[Empate]], e os [[Ponto]]s dessa vão valer em dobro.
