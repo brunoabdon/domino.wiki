@@ -1,0 +1,1 @@
+Cada um dos 4 participantes do Jogo, identificados pelos números de 0 a 3.
