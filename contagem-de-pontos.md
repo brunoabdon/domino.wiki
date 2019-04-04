@@ -1,0 +1,1 @@
+Método pra decidir a [[dupla]] vitoriosa numa [[partida]] que [[travou|Travar]]: Vence a dupla do [[jogador]] que tiver menos [[ponto]]s na [[mão]] (podendo haver um [[empate]]).
