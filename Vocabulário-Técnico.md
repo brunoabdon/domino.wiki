@@ -35,5 +35,5 @@
 * [[Sentar]]: O ato de um [[Jogador]] tomar posição pra começar um Jogo. Os [[Jogador]]es de 0 a 3 se sentam nas [[cadeira]]s de 0 a 3. As [[Dupla]]s são 0 e 2 contra 1 e 3.
 * [[Terno]]: O [[Número]] com 3 [[pontinhos]].
 * [[Toque]]: A [[Jogada]] de um [[Jogador]] que não tem uma [[Pedra]] que encaixe na [[Mesa]].
-* [[Travar]]: Quando os 4 [[Jogador]]es Tocam em sequência, a [[Partida]] Trava, e vai ser decidida pela [[Contagem de [[Ponto]]s]].
+* [[Travar]]: Quando os 4 [[Jogador]]es Tocam em sequência, a [[Partida]] Trava, e vai ser decidida pela [[Contagem de pontos]].
 * [[Vazia]]: O estado da [[Mesa]] antes da primeira [[Jogada]] de uma [[Partida]]. 
