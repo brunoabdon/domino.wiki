@@ -1,1 +1,1 @@
-Quando um Jogador ganha uma Partida sem ser por Empate.
+Quando um [[jogador]] ganha uma [[partida]] sem ser por [[contagem de pontos]].
