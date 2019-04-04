@@ -1,0 +1,1 @@
+Quando uma [[partida]] [[trava|Travar]] mas o [[jogador]] com menos [[ponto]]s na [[mão]] de uma [[dupla]] tem a mesma quantidade de pontos que o jogador da outra dupla com menos pontos na mão.
